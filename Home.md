@@ -3,7 +3,7 @@
 AMGE is a open-source game engine based on Mogre
 
 ## Features:
-* Script System
+* Individual Script System
 * Mod System
 * Localization System
 * App State System 
