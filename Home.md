@@ -1,4 +1,4 @@
-# Welcome to the AMGE wiki!
+## Introdution
 
 AMGE is a open-source game engine based on Mogre
 
