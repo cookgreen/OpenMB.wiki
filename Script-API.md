@@ -11,11 +11,12 @@ There are 9 register variable in the system, you can store some specific value i
 
 Register Variable|Description  
 -----------------|-----------  
-`reg1`|Global Register Variable #1  
-`reg2`|Global Register Variable #2  
-`reg3`|Global Register Variable #3  
-`reg4`|Global Register Variable #4  
-`reg5`|Global Register Variable #5  
+`reg0`|Global Register Variable #1  
+`reg1`|Global Register Variable #2  
+`reg2`|Global Register Variable #3  
+`reg3`|Global Register Variable #4  
+`reg4`|Global Register Variable #5  
+`reg5`|Global Register Variable #6  
 `vect1`|Global Vector Variable #1  
 `vect2`|Global Vector Variable #2  
 `vect3`|Global Vector Variable #3  
