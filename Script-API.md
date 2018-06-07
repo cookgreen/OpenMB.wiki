@@ -32,5 +32,5 @@ Script Command|Param|Description
 `function`|**#1**: Function Name|Start a function code region, and end with `end`   
 `loop`|**#1**: Start Value<br>**#2**: End Value<br>**#3**: Step|Start a loop code region, and end with `end` 
 `remove_light`|**#1**: Light Name|Remove a light with specific name   
-`spawn`|**#1**: Character Type<br>**#2**: Character ID<br>**#3**: Character Team<br>**#4**: Spawn Position X<br>**#5**: Spawn Position Y<br>**#6**: Spawn Position Z|Spawn a character with specific id and name 
+`spawn`|**#1**: Character Type<br>**#2**: Character ID<br>**#3**: Character Team<br>**#4**: Spawn Vector|Spawn a character with specific id and name 
 `store`|**#1**: Destion Value<br>**#2**: Source Value|Store value to destion value from source value   
