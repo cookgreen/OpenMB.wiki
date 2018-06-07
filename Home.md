@@ -7,6 +7,8 @@ AMGE is a open-source game engine based on Mogre
 * Mod System
 * Localization System
 * App State System 
+* Physics System
+* GUI System
 
 # License:
 GPLv3
