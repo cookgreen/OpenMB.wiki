@@ -11,16 +11,8 @@ There are 9 register variable in the system, you can store some specific value i
 
 Register Variable|Description  
 -----------------|-----------  
-`reg0`|Global Register Variable #1  
-`reg1`|Global Register Variable #2  
-`reg2`|Global Register Variable #3  
-`reg3`|Global Register Variable #4  
-`reg4`|Global Register Variable #5  
-`reg5`|Global Register Variable #6  
-`vect1`|Global Vector Variable #1  
-`vect2`|Global Vector Variable #2  
-`vect3`|Global Vector Variable #3  
-`vect4`|Global Vector Variable #4  
+`reg`0~5|Global Register Variable #1~#5  
+`vect`1~5|Global Vector Variable #1~#5   
 
 # API:  
 Script Command|Param|Description  
@@ -30,7 +22,14 @@ Script Command|Param|Description
 `call`|**#1**: Function Name|Call a function with specific name   
 `end`|None|End Syntax   
 `function`|**#1**: Function Name|Start a function code region, and end with `end`   
+`init_vector`|**#1**: Vector Variable|Reset value a vector
 `loop`|**#1**: Start Value<br>**#2**: End Value<br>**#3**: Step|Start a loop code region, and end with `end` 
 `remove_light`|**#1**: Light Name|Remove a light with specific name   
 `spawn`|**#1**: Character Type<br>**#2**: Character ID<br>**#3**: Character Team<br>**#4**: Spawn Vector|Spawn a character with specific id and name 
-`store`|**#1**: Destion Value<br>**#2**: Source Value|Store value to destion value from source value   
+`store`|**#1**: Destion Value<br>**#2**: Source Value|Store value to destion value from source value  
+`vector_get_x`|**#1**: Destion Value<br>**#2**: Vector Variable|Get Vector Variable `x` value   
+`vector_get_y`|**#1**: Destion Value<br>**#2**: Vector Variable|Get Vector Variable `y` value   
+`vector_get_z`|**#1**: Destion Value<br>**#2**: Vector Variable|Get Vector Variable `z` value   
+`vector_set_x`|**#1**: Vector Variable<br>**#2**: Value|Set Vector Variable `x` value   
+`vector_set_y`|**#1**: Vector Variable<br>**#2**: Value|Set Vector Variable `y` value   
+`vector_set_z`|**#1**: Vector Variable<br>**#2**: Value|Set Vector Variable `z` value  
