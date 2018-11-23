@@ -1,6 +1,5 @@
 # Introdution
-
-AMGE is a open-source game engine based on Mogre
+AMGE is a open-source game engine based on Mogre, licensed under GNU GPLv3.
 
 # Features:
 * [Individual Script System](Script-API)
@@ -11,4 +10,4 @@ AMGE is a open-source game engine based on Mogre
 * GUI System
 
 # License:
-GPLv3
+GNU GPLv3
