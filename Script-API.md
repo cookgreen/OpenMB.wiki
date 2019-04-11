@@ -27,6 +27,7 @@ Script Command|Param|Description
 `remove_light`|**#1**: Light Name|Remove a light with specific name   
 `spawn`|**#1**: Character Type<br>**#2**: Character ID<br>**#3**: Character Team<br>**#4**: Spawn Vector|Spawn a character with specific id and name 
 `store`|**#1**: Destion Value<br>**#2**: Source Value|Store value to destion value from source value  
+`trigger`|**#1**: Trigger Name|Start a trigger code region, and end with `end`  
 `vector_get_x`|**#1**: Destion Value<br>**#2**: Vector Variable|Get Vector Variable `x` value   
 `vector_get_y`|**#1**: Destion Value<br>**#2**: Vector Variable|Get Vector Variable `y` value   
 `vector_get_z`|**#1**: Destion Value<br>**#2**: Vector Variable|Get Vector Variable `z` value   
