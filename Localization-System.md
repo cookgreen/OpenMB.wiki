@@ -2,7 +2,7 @@
 AMGE use `ucs` file as the localization file, all localization files are saved under `Locate` folder
 
 # Available Localization:
-`cns` - Simple Chinese  
+`cns` - Simplified Chinese  
 `cnt` - Traditional Chinese  
 `de`  - German  
 `en`  - English  
