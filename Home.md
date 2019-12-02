@@ -1,5 +1,5 @@
 # Introdution
-AMGE is a open-source game engine based on Mogre, licensed under GNU GPLv3.
+OpenMB is a open-source game engine based on Mogre, licensed under GNU GPLv3.
 
 # Features:
 * [Individual Script System](Script-API)
