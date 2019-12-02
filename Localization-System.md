@@ -1,5 +1,5 @@
 # Summary
-AMGE use `ucs` file as the localization file, all localization files are saved under `Locate` folder
+The engine use `ucs` file as the localization file, all localization files are saved under `Locate` folder of mod
 
 # Available Localization:
 `cns` - Simplified Chinese  
