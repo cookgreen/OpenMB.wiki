@@ -1,4 +1,4 @@
 # Summary
 # Parts
-## UI layout Xml File
+## UI Layout Xml File
 ## UI Script File
