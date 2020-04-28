@@ -7,7 +7,9 @@ The Xml Files include the data of the module such like item data, trooper data, 
   
 The Script Files control the logic of the module  
 
-# Parts 类型  
+# Parts 
 ## Assembly Files
 ## Xml Files
-## Script Files
+## Script Files  
+
+# Interfaces
