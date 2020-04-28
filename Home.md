@@ -9,5 +9,9 @@ OpenMB is a open-source game engine based on Mogre, licensed under GNU GPLv3.
 * [Physics System](Physics-System)  
 * [Script-driven GUI System](Script-driven-GUI-System)  
 
+# API:
+* [Script API](Script-API)
+* [Mod API](Mod-API)
+
 # License:
 GNU GPLv3
