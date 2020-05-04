@@ -16,8 +16,8 @@ Default mod called `Kingdom & Knights` which is fantasty world contains magic an
 * Skware  
 * Meson's Order  
 * Lydols Pirates  
-* Kingdom of Moldvian Forest  
-* Battaria  
+* Kingdom of Moldavian Forest  
+* Bataria  
 * Verania  
 * The Magic  
 
