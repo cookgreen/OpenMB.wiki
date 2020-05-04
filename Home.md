@@ -1,5 +1,6 @@
 # Introdution
-OpenMB is a open-source game engine based on Mogre, licensed under GNU GPLv3.
+OpenMB is a open-source game engine based on Mogre, licensed under GNU GPLv3.  
+Default mod called `Kingdom & Knights` which create Skware Universe  
 
 # Parts:
 * [Menu System](Menu-System)
