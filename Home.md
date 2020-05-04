@@ -19,6 +19,8 @@ Default mod called `Kingdom & Knights` which is fantasty world contains magic an
 * Kingdom of Moldavian Forest  
 * Bataria  
 * Verania  
+* Velonisen Empire  
+* The Shadow Legion  
 * The Magic  
 
 # API:
