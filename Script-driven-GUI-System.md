@@ -16,6 +16,6 @@ Param 2: value
 ```
 function uiEventChanged
   store_input_param %widgetID 1
-  store_input_param &value 2 
+  store_input_param %value 2 
 end
 ```
