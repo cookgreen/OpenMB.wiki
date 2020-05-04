@@ -2,7 +2,7 @@
 OpenMB is a open-source game engine based on Mogre, licensed under GNU GPLv3.  
 Default mod called `Kingdom & Knights` which create Skware Universe  
 
-# Main Factions:
+# Universe:
 * Skware  
 * Meson's Order  
 * Lydols Pirates  
