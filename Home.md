@@ -2,14 +2,6 @@
 OpenMB is a open-source game engine based on Mogre, licensed under GNU GPLv3.  
 Default mod called `Kingdom & Knights` which create Skware Universe  
 
-# Universe:
-* Skware  
-* Meson's Order  
-* Lydols Pirates  
-* Kingdom of Moldvian Forest  
-* Battaria  
-* Verania  
-
 # Modding:
 * [Menu System](Menu-System)
 * [Script System](Script-System)
@@ -19,6 +11,15 @@ Default mod called `Kingdom & Knights` which create Skware Universe
 * [Physics System](Physics-System)  
 * [Script-driven GUI System](Script-driven-GUI-System)  
 * [Trigger System](Trigger-System)  
+
+# Universe:
+* Skware  
+* Meson's Order  
+* Lydols Pirates  
+* Kingdom of Moldvian Forest  
+* Battaria  
+* Verania  
+* The Magic  
 
 # API:
 * [Script API](Script-API)
