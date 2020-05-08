@@ -1,4 +1,6 @@
 # Summary
 # Parts
-## Script Type Introdution
-[Script Type](Script-Type)
+## Script Type  
+[Script Type](Script-Type)  
+## Script API  
+[Script API](Script-API)  
