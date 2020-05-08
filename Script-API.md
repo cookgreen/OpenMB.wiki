@@ -1,5 +1,5 @@
 # Introduction:
-AMGE has a individual script system like `lua` or `python`
+OpenMB has a individual script system like `lua` or `python`
 
 # Basic Information
 ## Global Variable
