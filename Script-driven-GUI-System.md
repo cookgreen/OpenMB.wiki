@@ -1,6 +1,23 @@
 # Summary
 # Parts
 ## UI Layout Xml File
+### Parts
+#### UILayout Node  
+The UILayout Node is the root of the UI Xml definetion
+##### Attributes:  
+`ID` - ID for this UI  
+#### Background Node  
+The Background Node described the UI background
+##### Attributes:  
+`Type` - UI Background Type  
+#### Script Node  
+The `Script` Node attached the script file for this UI  
+#### Widgets Node  
+`Widgets` Node included many Widget Node for describing the widgets of this UI  
+#### Widget Node  
+`Widget` Node described a specific Widget defined in engine or mod  
+#### Widget Parameter Node  
+`Widget` Parameters will give the parameters to the widget factory when contruct the widget  
 ### Example:  
 ```
 <UILayout ID="ui_custom_game">
