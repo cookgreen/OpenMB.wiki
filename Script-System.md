@@ -14,18 +14,19 @@ assign $variable value
   
 Define a function:
 ```
-function FunctionName
+function [FunctionName]
 end
 ```
 
 Call a function:  
 ```
-call FunctionName
+call [FunctionName]  
 ```
 
 Loop:  
 ```
-loop 1 10 1
+loop [StartValue] [EndValue] [StepNumber]  
+[Current Number stored in %current varaible]
 end
 ```
 
