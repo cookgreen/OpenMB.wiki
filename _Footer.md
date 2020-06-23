@@ -1,1 +1,1 @@
-[openmb - moddb](https://www.moddb.com/games/openmb)
+[openmb (moddb)](https://www.moddb.com/games/openmb) - [openmb discord](https://discord.gg/wgyBwAy)
