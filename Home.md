@@ -21,7 +21,7 @@ Default mod called `Kingdom & Knights` which is fantasty world contains magic an
 * Verania  
 * Velonisen Empire  
 * The Shadow Legion  
-* The Magic  
+* The Magic System  
 
 # API:
 * [Script API](Script-API)
