@@ -1,15 +1,15 @@
 ## Code Example:  
 ```
-	<Menu id="mnu_start_game">
-		<Title>Welcome to OpenMB, please choose the game difficult before starting game.</Title>
-		<Logic>mnu_start_game.script</Logic>
-		<Children>
-			<MenuItem id="mni_start_game_easy">Easy</MenuItem>
-			<MenuItem id="mni_start_game_medium">Medium</MenuItem>
-			<MenuItem id="mni_start_game_hard">Hard</MenuItem>
-			<MenuItem id="mni_return">Return</MenuItem>
-		</Children>
-	</Menu>
+<Menu id="mnu_start_game">
+	<Title>Welcome to OpenMB, please choose the game difficult before starting game.</Title>
+	<Logic>mnu_start_game.script</Logic>
+	<Children>
+		<MenuItem id="mni_start_game_easy">Easy</MenuItem>
+		<MenuItem id="mni_start_game_medium">Medium</MenuItem>
+		<MenuItem id="mni_start_game_hard">Hard</MenuItem>
+		<MenuItem id="mni_return">Return</MenuItem>
+	</Children>
+</Menu>
 ```
 ## Elements:  
 ### `<Menu>` Element
