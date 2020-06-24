@@ -37,3 +37,7 @@ Each menuItem has id and displayText
 
 ### switch a menu  
 Use `switch_menu` script command to switch a specific menu, the parameter on needed is menu's id  
+such like:  
+```
+switch_menu YourMenuID  
+```
