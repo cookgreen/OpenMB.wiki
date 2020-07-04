@@ -32,8 +32,15 @@ Each menuItem has id and displayText
   
 ## Usage:  
 ### menuInit script function  
+Parameter Name|Description  
+------------|--------------  
+None|-  
+
 
 ### menuButtonClicked script function  
+Parameter Name|Description  
+------------|--------------  
+Menu Item ID|Which menu item you clicked  
 
 ### switch a menu  
 Use `switch_menu` script command to switch a specific menu, the parameter on needed is menu's id  
