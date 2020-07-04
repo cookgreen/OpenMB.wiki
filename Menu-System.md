@@ -1,4 +1,4 @@
-## Code Example:  
+## Xml:  
 ```
 <Menu id="mnu_start_game">
 	<Title>Welcome to OpenMB, please choose the game difficult before starting game.</Title>
@@ -31,16 +31,40 @@ MenuItem will be showned as the menu options which player can choose
 Each menuItem has id and displayText  
   
 ## Usage:  
-### menuInit script function  
+### `menuInit` script function  
 Parameter Name|Description  
 ------------|--------------  
 None|-  
 
 
-### menuButtonClicked script function  
+### `menuButtonClicked` script function  
 Parameter Name|Description  
 ------------|--------------  
 Menu Item ID|Which menu item you clicked  
+
+### Example  
+Think about you create a menu in xml with ID `menu_example` and script is `menu_example.script`  
+It has three menu item as following:  
+* Option 1 with ID `mni_option_1`
+* Option 2 with ID `mni_option_2`  
+
+You can use your menu in script like this:  
+```
+function menuInit
+end
+
+function menuButtonClicked
+   store_input_param %menuID 1 #Store the menu ID into variable %menuID
+   switch %menuID
+       case mni_option_1
+           display_message @{You clicked Option 1!}
+           end
+       case mni_option_2
+           display_message @{You clicked Option 2!}
+           end
+   end
+end
+```
 
 ### switch a menu  
 Use `switch_menu` script command to switch a specific menu, the parameter on needed is menu's id  
