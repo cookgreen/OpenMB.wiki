@@ -21,17 +21,17 @@ The `Script` Node attached the script file for this UI
 ### Example:  
 ```
 <UILayout ID="ui_custom_game">
-		<Background Type="NoChange"></Background>
-		<Script>ui_custom_game.script</Script>
-		<Widgets>
-			<Widget Type="Label" TrayLocation="TL_TOP">
-				<WidgetParameters>
-					<WidgetParameter Name="name" Type="String">lbTitle</WidgetParameter>
-					<WidgetParameter Name="caption" Type="String">str_custom_game_title</WidgetParameter>
-					<WidgetParameter Name="width" Type="Float">200</WidgetParameter>
-				</WidgetParameters>
-			</Widget>
-		</Widgets>
+	<Background Type="NoChange"></Background>
+	<Script>ui_custom_game.script</Script>
+	<Widgets>
+		<Widget Type="Label" TrayLocation="TL_TOP">
+			<WidgetParameters>
+				<WidgetParameter Name="name" Type="String">lbTitle</WidgetParameter>
+				<WidgetParameter Name="caption" Type="String">str_custom_game_title</WidgetParameter>
+				<WidgetParameter Name="width" Type="Float">200</WidgetParameter>
+			</WidgetParameters>
+		</Widget>
+	</Widgets>
 </UILayout>
 ```
 ## UI Script File
