@@ -23,6 +23,26 @@ Call a function:
 call [FunctionName]  
 ```
 
+Condition:
+```
+if %value >= 100 
+  ...
+
+elseif condition_expression
+  ...
+end
+
+elseif condition_expression
+  ...
+end
+
+else
+  ...
+end
+
+end
+```
+
 Loop:  
 ```
 loop [StartValue] [EndValue] [StepNumber]  
