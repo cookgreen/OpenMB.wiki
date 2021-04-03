@@ -25,21 +25,11 @@ call [FunctionName]
 
 Condition:
 ```
-if %value >= 100 
+if_cond
   ...
 
-elseif condition_expression
+else_cond
   ...
-end
-
-elseif condition_expression
-  ...
-end
-
-else
-  ...
-end
-
 end
 ```
 
