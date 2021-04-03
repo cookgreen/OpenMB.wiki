@@ -17,16 +17,15 @@ Register Variable|Description
 # API:  
 ## OpenMB Engine:  
 ### Condition 
-
 Script Command|Param|Description  
 --------------|------|------  
 `eq`|**#1**: Operation Value 1<br>**#2**: Operation Value 2<br>|Operation Value 1==Operation Value 2?
-
+  
 ### Loop
-
 Script Command|Param|Description  
 --------------|------|------  
 `loop`|**#1**: Start Value<br>**#2**: End Value<br>**#3**: Step|Start a loop code region, and end with `end` 
+  
 ### Game  
 Script Command|Param|Description  
 --------------|------|------  
@@ -58,6 +57,10 @@ Script Command|Param|Description
 `vector_set_x`|**#1**: Vector Variable<br>**#2**: Value|Set Vector Variable `x` value   
 `vector_set_y`|**#1**: Vector Variable<br>**#2**: Value|Set Vector Variable `y` value   
 `vector_set_z`|**#1**: Vector Variable<br>**#2**: Value|Set Vector Variable `z` value  
+  
+### UI
+Script Command|Param|Description  
+--------------|------|------  
 `widget_add_item`|**#1**: widget name<br>**#2**: item|Widget with specific name add a item(Must impletment the `IHasSubItem` interface)  
 
 ## OpenMB.Mods.Common  
