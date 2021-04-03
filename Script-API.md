@@ -20,7 +20,7 @@ Register Variable|Description
 
 Script Command|Param|Description  
 --------------|------|------  
-eq|**#1**: Operation Value 1<br>**#2**: Operation Value 2<br>|Operation Value 1==Operation Value 2?
+`eq`|**#1**: Operation Value 1<br>**#2**: Operation Value 2<br>|Operation Value 1==Operation Value 2?
 
 ### Loop
 
