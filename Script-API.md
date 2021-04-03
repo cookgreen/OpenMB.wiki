@@ -16,6 +16,18 @@ Register Variable|Description
 
 # API:  
 ## OpenMB Engine:  
+### Condition 
+
+Script Command|Param|Description  
+--------------|------|------  
+eq|**#1**: Operation Value 1<br>**#2**: Operation Value 2<br>|Operation Value 1==Operation Value 2?
+
+### Loop
+
+Script Command|Param|Description  
+--------------|------|------  
+`loop`|**#1**: Start Value<br>**#2**: End Value<br>**#3**: Step|Start a loop code region, and end with `end` 
+### Game  
 Script Command|Param|Description  
 --------------|------|------  
 `add_light`|**#1**: Light Type<br>**#2**: Light Name<br>**#3**: Light Position Vector<br>**#4**: Light Direction Vector |Add a specific light to the scene with specific name  
@@ -31,7 +43,6 @@ Script Command|Param|Description
 `end`|None|End Syntax   
 `function`|**#1**: Function Name|Start a function code region, and end with `end`   
 `init_vector`|**#1**: Vector Variable|Reset value a vector
-`loop`|**#1**: Start Value<br>**#2**: End Value<br>**#3**: Step|Start a loop code region, and end with `end` 
 `namespace`|**#1**: Namespace name|Define a namespace
 `remove_light`|**#1**: Light Name|Remove a light with specific name   
 `spawn`|**#1**: Character Type<br>**#2**: Character ID<br>**#3**: Character Team<br>**#4**: Spawn Vector|Spawn a character with specific id and name 
